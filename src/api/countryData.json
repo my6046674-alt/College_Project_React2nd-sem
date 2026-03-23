@@ -1,0 +1,59 @@
+[
+ 
+  {
+    "id": 2,
+    "countryName": "Nepal",
+    "capital": "Kathmandu",
+    "population": "30 million",
+    "interestingFacts": "Nepal is home to Mount Everest, the highest mountain in the world."
+  },
+  {
+    "id": 3,
+    "countryName": "India",
+    "capital": "New Delhi",
+    "population": "1.4 billion",
+    "interestingFacts": "India has the largest democracy in the world."
+  },
+  {
+    "id": 4,
+    "countryName": "China",
+    "capital": "Beijing",
+    "population": "1.4 billion",
+    "interestingFacts": "The Great Wall of China is visible from space (myth, but very famous)."
+  },
+  {
+    "id": 5,
+    "countryName": "Japan",
+    "capital": "Tokyo",
+    "population": "125 million",
+    "interestingFacts": "Japan has the highest life expectancy in the world."
+  },
+  {
+    "id": 6,
+    "countryName": "United States",
+    "capital": "Washington, D.C.",
+    "population": "331 million",
+    "interestingFacts": "The USA has 50 states and the world's largest economy."
+  },
+  {
+    "id": 7,
+    "countryName": "United Kingdom",
+    "capital": "London",
+    "population": "67 million",
+    "interestingFacts": "London has hosted the Olympic Games three times."
+  },
+  {
+    "id": 8,
+    "countryName": "Australia",
+    "capital": "Canberra",
+    "population": "26 million",
+    "interestingFacts": "Australia is both a country and a continent."
+  },
+  {
+    "id": 9,
+    "countryName": "Brazil",
+    "capital": "Brasília",
+    "population": "214 million",
+    "interestingFacts": "Brazil is home to the Amazon Rainforest."
+  }
+]
